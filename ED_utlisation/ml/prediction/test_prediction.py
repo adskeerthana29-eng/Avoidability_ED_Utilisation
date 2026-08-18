@@ -9,7 +9,7 @@ patient = {
 
     "past_diagnosis_category_mode": "Respiratory",
 
-    "triage_acuity": "Low",
+    "triage_acuity": 4,
 
     "prior_ed_visits": 3,
 
@@ -54,11 +54,11 @@ patient = {
 
     "oxygen_saturation": 98,
 
-    "symptom_fever_chills": "No",
+    "symptom_fever_chills": 0,
 
-    "symptom_cold_cough": "Yes",
+    "symptom_cold_cough": 1,
 
-    "symptom_vomiting": "No",
+    "symptom_vomiting": 0,
 
     "symptom_duration_days": 3,
 

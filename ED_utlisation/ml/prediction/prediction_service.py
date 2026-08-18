@@ -136,6 +136,56 @@ def predict_patient(patient):
 
 
     # --------------------------------------------------------
+    # Validate triage_acuity (must be integer 1-5)
+    # --------------------------------------------------------
+
+    try:
+
+        acuity_value = int(
+            patient["triage_acuity"]
+        )
+
+    except (ValueError, TypeError):
+
+        raise ValueError(
+            "triage_acuity must be an integer 1-5, got: "
+            f"{patient['triage_acuity']!r}"
+        )
+
+    if acuity_value not in [1, 2, 3, 4, 5]:
+
+        raise ValueError(
+            "triage_acuity must be between 1 and 5, got: "
+            f"{acuity_value}"
+        )
+
+
+    # --------------------------------------------------------
+    # Validate binary fields (must be 0 or 1)
+    # --------------------------------------------------------
+
+    BINARY_FIELDS = [
+        "symptom_fever_chills",
+        "symptom_cold_cough",
+        "symptom_vomiting",
+        "barrier_no_insurance",
+        "barrier_after_hours_problem",
+        "transportation_barrier",
+        "alternative_care_access",
+        "has_primary_care_provider"
+    ]
+
+    for field in BINARY_FIELDS:
+
+        if str(patient[field]).strip() not in ["0", "1"]:
+
+            raise ValueError(
+                f"{field} must be 0 or 1, got: "
+                f"{patient[field]!r}"
+            )
+
+
+    # --------------------------------------------------------
     # Create DataFrame
     # --------------------------------------------------------
 

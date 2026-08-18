@@ -100,13 +100,13 @@ patient_1 = {
     # --------------------------------------------------------
 
     "symptom_fever_chills":
-        "No",
+        0,
 
     "symptom_cold_cough":
-        "Yes",
+        1,
 
     "symptom_vomiting":
-        "No",
+        0,
 
     "symptom_duration_days":
         3,
@@ -226,13 +226,13 @@ patient_2 = {
     # --------------------------------------------------------
 
     "symptom_fever_chills":
-        "No",
+        0,
 
     "symptom_cold_cough":
-        "Yes",
+        1,
 
     "symptom_vomiting":
-        "No",
+        0,
 
     "symptom_duration_days":
         3,
@@ -323,7 +323,7 @@ patient_3 = {
         "Cardiovascular",
 
     "severity":
-        "High",
+        "Severe",
 
 
     # --------------------------------------------------------
@@ -354,13 +354,13 @@ patient_3 = {
     # --------------------------------------------------------
 
     "symptom_fever_chills":
-        "No",
+        0,
 
     "symptom_cold_cough":
-        "No",
+        0,
 
     "symptom_vomiting":
-        "No",
+        0,
 
     "symptom_duration_days":
         1,

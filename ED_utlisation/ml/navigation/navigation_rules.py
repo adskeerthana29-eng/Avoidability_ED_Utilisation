@@ -14,7 +14,7 @@
 #
 # Clinical safety:
 #   - Triage acuity: 1–5
-#   - Severity: Mild / Moderate / High
+#   - Severity: Mild / Moderate / Severe
 #   - Oxygen saturation
 #   - Heart rate
 #   - Systolic BP
@@ -72,7 +72,10 @@ def clinical_safety_check(patient):
             TypeError
         ):
 
-            pass
+            safety_reasons.append(
+                "Unable to parse triage acuity — "
+                "flagged for manual review"
+            )
 
 
     # ========================================================
@@ -82,9 +85,9 @@ def clinical_safety_check(patient):
     # Dataset values:
     # Mild
     # Moderate
-    # High
+    # Severe
     #
-    # High severity -> safety review
+    # Severe severity -> safety review
     # ========================================================
 
     severity = str(
@@ -95,7 +98,7 @@ def clinical_safety_check(patient):
     ).strip().lower()
 
 
-    if severity == "high":
+    if severity == "severe":
 
         safety_reasons.append(
             "High severity"

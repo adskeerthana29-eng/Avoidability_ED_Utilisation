@@ -263,7 +263,7 @@ if __name__ == "__main__":
         "ed_visits_last_30_days": 1,
         "ed_visits_last_90_days": 3,
         "days_since_last_ed_visit": 20,
-        "triage_acuity": "Moderate",
+        "triage_acuity": 3,
         "care_management_contact_last_90_days": 1,
         "pcp_visits_last_12_months": 2,
         "days_since_last_pcp_visit": 30,

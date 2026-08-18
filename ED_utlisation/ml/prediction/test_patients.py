@@ -9,7 +9,7 @@ patient_1 = {
 
     # Past
     "past_diagnosis_category_mode": "Respiratory",
-    "triage_acuity": "Low",
+    "triage_acuity": 4,
     "prior_ed_visits": 3,
     "ed_visits_last_30_days": 2,
     "ed_visits_last_90_days": 4,
@@ -33,9 +33,9 @@ patient_1 = {
     "respiratory_rate": 16,
     "oxygen_saturation": 98,
 
-    "symptom_fever_chills": "No",
-    "symptom_cold_cough": "Yes",
-    "symptom_vomiting": "No",
+    "symptom_fever_chills": 0,
+    "symptom_cold_cough": 1,
+    "symptom_vomiting": 0,
     "symptom_duration_days": 3,
 
     # Barriers
@@ -55,7 +55,7 @@ patient_2 = {
 
     # Past
     "past_diagnosis_category_mode": "Respiratory",
-    "triage_acuity": "Low",
+    "triage_acuity": 4,
     "prior_ed_visits": 0,
     "ed_visits_last_30_days": 0,
     "ed_visits_last_90_days": 0,
@@ -79,9 +79,9 @@ patient_2 = {
     "respiratory_rate": 16,
     "oxygen_saturation": 98,
 
-    "symptom_fever_chills": "No",
-    "symptom_cold_cough": "Yes",
-    "symptom_vomiting": "No",
+    "symptom_fever_chills": 0,
+    "symptom_cold_cough": 1,
+    "symptom_vomiting": 0,
     "symptom_duration_days": 3,
 
     # Barriers
@@ -101,7 +101,7 @@ patient_3 = {
 
     # Past
     "past_diagnosis_category_mode": "Cardiovascular",
-    "triage_acuity": "High",
+    "triage_acuity": 1,
     "prior_ed_visits": 1,
     "ed_visits_last_30_days": 0,
     "ed_visits_last_90_days": 1,
@@ -125,9 +125,9 @@ patient_3 = {
     "respiratory_rate": 26,
     "oxygen_saturation": 91,
 
-    "symptom_fever_chills": "No",
-    "symptom_cold_cough": "No",
-    "symptom_vomiting": "No",
+    "symptom_fever_chills": 0,
+    "symptom_cold_cough": 0,
+    "symptom_vomiting": 0,
     "symptom_duration_days": 1,
 
     # Barriers
